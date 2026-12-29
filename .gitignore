@@ -1,0 +1,18 @@
+# Dependencies / build output (none required, kept for safety)
+dist/
+build/
+
+# Vercel local state
+.vercel
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
