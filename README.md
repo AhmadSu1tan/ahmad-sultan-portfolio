@@ -1,6 +1,6 @@
 # Ahmad Sultan — Professional Portfolio
 
-Personal portfolio website for **Ahmad Sultan**, a digital solutions consultant based in Karachi, Pakistan, working with businesses online.
+Personal portfolio website for **Ahmad Sultan**, a digital solutions consultant based in Dar es Salaam, Tanzania, working with businesses online.
 
 **Main services:** SEO, Content Writing, Niche Research, E-commerce Product Research and Web Development.
 **Additional expertise:** AI Automation, E-commerce Stores and Pentesting (authorized testing only, with written permission and an agreed scope, delivered as a report with fixes).
