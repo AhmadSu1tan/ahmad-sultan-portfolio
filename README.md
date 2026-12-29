@@ -60,8 +60,6 @@ python3 -m http.server 8000
 - [ ] Confirm the final production domain, then replace the placeholder canonical
       `https://ahmad-sultan-portfolio.vercel.app/` in `index.html`, `robots.txt`
       and `sitemap.xml` with the real URL.
-- [ ] Add Ahmad's LinkedIn profile URL (the LinkedIn panel currently says
-      "Profile link coming soon" — no placeholder URL is linked).
 - [ ] Projects are intentionally anonymized case studies (no real project,
       brand or shop names, no outbound project links) at Ahmad's direction.
       Keep it that way unless he approves naming a project.
