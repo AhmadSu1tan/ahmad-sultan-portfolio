@@ -57,9 +57,8 @@ python3 -m http.server 8000
 
 ## Before going live — checklist
 
-- [ ] Confirm the final production domain, then replace the placeholder canonical
-      `https://ahmad-sultan-portfolio.vercel.app/` in `index.html`, `robots.txt`
-      and `sitemap.xml` with the real URL.
+- [x] Production domain confirmed: `https://ahmad-sultan-portfolio-two.vercel.app/`
+      (canonical in `index.html`, `robots.txt` and `sitemap.xml`).
 - [ ] Projects are intentionally anonymized case studies (no real project,
       brand or shop names, no outbound project links) at Ahmad's direction.
       Keep it that way unless he approves naming a project.
