@@ -308,3 +308,16 @@ a:hover{text-decoration:underline}
   .service-card:hover,.service-card:focus-within,.project-card:hover,.mini-card:hover,.process-card:hover,.skill-card:hover,.network-card:hover,.btn:hover,.icon-strip li:hover{transform:none}
   .card-shine{display:none}
 }
+
+/* Real icons + project header images */
+.ico-svg{width:24px;height:24px;flex:none}
+.service-ico .ico-svg{width:27px;height:27px}
+.skill-head h3{display:flex;align-items:center;gap:9px}
+.skill-head .ico-svg{width:21px;height:21px;color:var(--violet)}
+.ico-violet{color:#7C3AED}.ico-cyan{color:#0284C7}.ico-teal{color:#0F766E}.ico-pink{color:#DB2777}
+.ico-amber{color:#D97706}.ico-rose{color:#E11D48}.ico-green{color:#16A34A}.ico-indigo{color:#4F46E5}
+.project-thumb{overflow:hidden}
+.thumb-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.project-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,24,39,.05),rgba(76,29,149,.38));pointer-events:none}
+.project-card:hover .thumb-img{transform:scale(1.07)}
+.thumb-browser{z-index:2}
