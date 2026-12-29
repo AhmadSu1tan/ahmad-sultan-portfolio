@@ -1,430 +1,871 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ahmad Sultan — Grow Your Business with Smart Digital Solutions</title>
-  <meta name="description" content="Ahmad Sultan helps businesses automate operations, get more traffic, build high-converting online stores, secure their websites and create modern web experiences. SEO, content writing, niche research, e-commerce product research and web development.">
-  <link rel="canonical" href="https://ahmad-sultan-portfolio-two.vercel.app/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Ahmad Sultan — Grow Your Business with Smart Digital Solutions">
-  <meta property="og:description" content="SEO, content writing, niche research, e-commerce product research and web development — end-to-end digital solutions for modern businesses.">
-  <meta property="og:url" content="https://ahmad-sultan-portfolio-two.vercel.app/">
-  <meta property="og:image" content="https://github.com/AhmadSu1tan.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ahmad Sultan — Digital Solutions Consultant">
-  <meta name="twitter:description" content="SEO, content writing, niche research, product research and web development for growing businesses.">
-  <meta name="theme-color" content="#8B5CF6">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B5CF6'/%3E%3Cstop offset='1' stop-color='%2306B6D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Ahmad Sultan",
-    "jobTitle": "Digital Solutions Consultant",
-    "description": "SEO, content writing, niche research, e-commerce product research, web development, AI automation, e-commerce stores and authorized penetration testing.",
-    "email": "mailto:ahmadsultan.ecom@gmail.com",
-    "image": "https://github.com/AhmadSu1tan.png",
-    "url": "https://ahmad-sultan-portfolio-two.vercel.app/",
-    "address": { "@type": "PostalAddress", "addressLocality": "Dar es Salaam", "addressCountry": "TZ" },
-    "sameAs": ["https://github.com/AhmadSu1tan"],
-    "knowsAbout": ["SEO", "Content Writing", "Niche Research", "E-commerce Product Research", "Web Development", "AI Automation", "E-commerce", "Penetration Testing"]
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Ahmad Sultan — Digital Solutions Consultant, Dar es Salaam, Tanzania. SEO, content writing, niche research, e-commerce product research and web development." />
+<link rel="canonical" href="https://ahmad-sultan-portfolio-two.vercel.app/" />
+<meta property="og:title" content="Ahmad Sultan — Digital Solutions Consultant" />
+<meta property="og:description" content="Grow Your Business with Smart Digital Solutions — SEO, content writing, niche research, e-commerce product research and web development." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ahmad-sultan-portfolio-two.vercel.app/" />
+<meta property="og:image" content="https://github.com/AhmadSu1tan.png" />
+<link rel="icon" href="data:," />
+<title>Ahmad Sultan — Digital Solutions Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F8F7FF; --tint:#EDE9FE; --card:#ffffff;
+    --ink:#111827; --muted:#5b6474; --line:#e6e2f5;
+    --purple:#8B5CF6; --purple-dark:#7c3aed; --cyan:#06B6D4;
+    --grad:linear-gradient(92deg,#8B5CF6 0%,#6366f1 48%,#06B6D4 100%);
+    --shadow:0 18px 45px rgba(124,58,237,.10), 0 4px 14px rgba(17,24,39,.05);
+    --shadow-sm:0 8px 24px rgba(124,58,237,.08), 0 2px 8px rgba(17,24,39,.04);
+    --radius:22px;
   }
-  </script>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:86px}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16.5px;line-height:1.65;overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    -webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:"Poppins",sans-serif;line-height:1.15;margin:0;letter-spacing:-.01em}
+  p{margin:0}
+  a{color:inherit}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* ---------- Nav ---------- */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(248,247,255,.9);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-family:"Poppins",sans-serif;
+    font-weight:700;font-size:19px;padding:8px 0}
+  .brand .mark{width:38px;height:38px;border-radius:12px;background:var(--grad);color:#fff;
+    display:grid;place-items:center;font-size:16px;font-weight:700;flex:none;
+    box-shadow:0 8px 18px rgba(139,92,246,.35)}
+  nav.links{display:flex;gap:2px;align-items:center}
+  nav.links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--muted);
+    padding:10px 13px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+  nav.links a:hover{color:var(--purple-dark);background:var(--tint)}
+  nav.links a.talk{background:var(--grad);color:#fff;font-weight:600;padding:10px 22px;
+    border-radius:999px;margin-left:10px;box-shadow:0 10px 22px rgba(139,92,246,.32)}
+  nav.links a.talk:hover{color:#fff;filter:brightness(1.06)}
+  .burger{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+    width:46px;height:46px;cursor:pointer;place-items:center;color:var(--ink)}
+  @media (max-width:760px){
+    .burger{display:grid}
+    nav.links{position:absolute;top:68px;left:14px;right:14px;flex-direction:column;align-items:stretch;
+      background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:var(--shadow);
+      display:none}
+    nav.links.open{display:flex}
+    nav.links a{justify-content:flex-start}
+    nav.links a.talk{margin:8px 0 2px;justify-content:center}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding:64px 0 54px;overflow:hidden;
+    background:
+      radial-gradient(ellipse 55% 60% at 88% 6%,rgba(139,92,246,.16),transparent 65%),
+      radial-gradient(ellipse 45% 55% at 4% 92%,rgba(6,182,212,.13),transparent 65%),
+      linear-gradient(180deg,#F3F0FF 0%,var(--bg) 100%)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);gap:52px;align-items:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    color:var(--purple-dark);font-size:13.5px;font-weight:600;padding:8px 16px;border-radius:999px;
+    box-shadow:var(--shadow-sm)}
+  .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+  .hero h1{font-size:clamp(40px,6vw,64px);font-weight:800;margin:22px 0 18px}
+  .hero .lede{color:var(--muted);font-size:18px;max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:600;
+    font-size:15.5px;padding:14px 28px;border-radius:999px;min-height:52px;border:1px solid transparent;
+    cursor:pointer;font-family:"Inter",sans-serif;transition:transform .15s ease,filter .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:var(--grad);color:#fff;box-shadow:0 14px 28px rgba(139,92,246,.34)}
+  .btn.white{background:#fff;color:var(--ink);border-color:var(--line);box-shadow:var(--shadow-sm)}
+  .btn.white:hover{color:var(--purple-dark)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:14px 38px;margin-top:40px}
+  .hero-stats .hs b{font-family:"Poppins",sans-serif;font-size:26px;font-weight:700;display:block;line-height:1.15}
+  .hero-stats .hs span{color:var(--muted);font-size:13.5px;font-weight:500}
+
+  /* Portrait card — Ahmad's GitHub profile photo */
+  .portrait-wrap{position:relative;max-width:430px;margin:0 auto;width:100%}
+  .portrait{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.7;
+    background:linear-gradient(165deg,#ddd6fe 0%,#c4b5fd 34%,#8B5CF6 72%,#06B6D4 130%);
+    box-shadow:0 30px 60px rgba(124,58,237,.28)}
+  .portrait img.photo{position:absolute;inset:0;width:100%;height:100%;display:block;
+    object-fit:cover;object-position:center}
+  .portrait .initials{position:absolute;bottom:22px;left:22px;background:rgba(255,255,255,.92);
+    border-radius:16px;padding:10px 18px;box-shadow:var(--shadow-sm)}
+  .portrait .initials b{font-family:"Poppins",sans-serif;font-size:16px;display:block;line-height:1.25}
+  .chip{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);
+    padding:11px 16px;display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:600;z-index:2}
+  .chip small{display:block;color:var(--muted);font-weight:500;font-size:12px;line-height:1.3}
+  .chip .ic{width:36px;height:36px;border-radius:11px;background:var(--tint);color:var(--purple-dark);
+    display:grid;place-items:center;flex:none}
+  .chip.c1{left:-26px;bottom:96px}
+  .chip.c2{right:-20px;top:158px}
+  .chip.c2 .ic{background:#cffafe;color:#0e7490}
+
+  /* ---------- Icon strip ---------- */
+  .strip{padding:8px 0 6px}
+  .strip-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px 26px;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px 34px;box-shadow:var(--shadow-sm)}
+  .strip-item{display:flex;align-items:center;gap:12px;font-family:"Poppins",sans-serif;
+    font-weight:600;font-size:16px}
+  .strip-item .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none}
+  .ic.purple{background:var(--tint);color:var(--purple-dark)}
+  .ic.cyan{background:#cffafe;color:#0e7490}
+  .ic.pink{background:#fce7f3;color:#be185d}
+  .ic.amber{background:#fef3c7;color:#b45309}
+  .ic.green{background:#d1fae5;color:#047857}
+
+  /* ---------- Sections ---------- */
+  section.block{padding:76px 0 8px}
+  .sec-head{max-width:44em;margin-bottom:36px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head .label{display:inline-block;background:var(--tint);color:var(--purple-dark);
+    font-size:13px;font-weight:700;padding:6px 15px;border-radius:999px;margin-bottom:14px}
+  .sec-head h2{font-size:clamp(30px,4.4vw,42px);font-weight:700;margin-bottom:12px}
+  .sec-head p{color:var(--muted);font-size:17px}
+  .sec-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+  .sec-row .sec-head{margin-bottom:0}
+  .view-all{display:inline-flex;align-items:center;gap:7px;font-weight:600;text-decoration:none;
+    color:var(--purple-dark);padding:10px 4px;min-height:44px}
+  .view-all:hover{text-decoration:underline}
+
+  /* Services — 5 cards: 3 across, then 2 wider, all equal height per row */
+  .svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+  .svc{grid-column:span 2;position:relative;display:flex;flex-direction:column;overflow:hidden;
+    /* Full-card accent wash: full density at the top-right corner,
+       fading across the whole card so no part stays plain white */
+    background:var(--card);
+    background:radial-gradient(145% 130% at 100% 0%,
+      var(--accent-soft) 0%,
+      color-mix(in srgb,var(--accent-soft) 84%,#fff) 34%,
+      color-mix(in srgb,var(--accent-soft) 60%,#fff) 68%,
+      color-mix(in srgb,var(--accent-soft) 44%,#fff) 100%);
+    border:1px solid color-mix(in srgb,var(--accent-soft) 72%,#d9d2f7);
+    border-radius:var(--radius);
+    padding:32px 28px 26px;box-shadow:var(--shadow-sm);
+    transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+  .svc.span3{grid-column:span 3}
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);
+    border-color:color-mix(in srgb,var(--accent-ink) 34%,#fff)}
+  .svc .num{position:absolute;top:28px;right:28px;z-index:1;font-family:"Poppins",sans-serif;
+    font-size:15px;font-weight:700;letter-spacing:.04em;
+    color:color-mix(in srgb,var(--accent-ink) 46%,#fff)}
+  .svc .ic{position:relative;z-index:1;width:56px;height:56px;border-radius:18px;display:grid;place-items:center;
+    margin-bottom:20px;background:rgba(255,255,255,.78);color:var(--accent-ink);
+    box-shadow:0 6px 16px rgba(17,24,39,.06),inset 0 0 0 1px rgba(255,255,255,.65)}
+  .svc h3{position:relative;z-index:1;font-size:20.5px;font-weight:600;margin-bottom:9px}
+  .svc p{position:relative;z-index:1;color:var(--muted);font-size:15.5px;line-height:1.65}
+  .svc-list{list-style:none;margin:20px 0 22px;padding:18px 0 0;
+    border-top:1px solid color-mix(in srgb,var(--accent-ink) 16%,transparent);
+    display:grid;gap:10px;position:relative;z-index:1}
+  .svc.span3 .svc-list{grid-template-columns:repeat(3,1fr);gap:12px}
+  .svc-list li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;font-weight:500;line-height:1.45}
+  .svc-list li::before{content:"✓";flex:none;width:19px;height:19px;margin-top:1px;border-radius:50%;
+    background:rgba(255,255,255,.82);color:var(--accent-ink);font-size:11px;font-weight:700;
+    display:grid;place-items:center}
+  .svc .proof{margin-top:auto;position:relative;z-index:1;display:flex;align-items:center;gap:9px;
+    background:rgba(255,255,255,.8);
+    border:1px solid color-mix(in srgb,var(--accent-ink) 14%,transparent);border-radius:14px;
+    padding:12px 16px;font-size:13.5px;font-weight:600;color:var(--accent-ink);line-height:1.4}
+  .svc .proof::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent-ink)}
+  .also{margin-top:38px}
+  .also h3{font-size:18px;font-weight:600;margin-bottom:16px}
+  .also-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .also-card{display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:18px;padding:20px}
+  .also-card .ic{width:44px;height:44px;border-radius:13px;background:#fff;color:var(--purple-dark);
+    display:grid;place-items:center;flex:none}
+  .also-card h4{font-size:16px;font-weight:600;margin-bottom:4px}
+  .also-card p{color:var(--muted);font-size:14px}
+
+  /* Projects */
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .proj{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+    transition:transform .18s ease,box-shadow .18s ease}
+  .proj:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .proj .thumb{height:190px;position:relative;color:#fff;overflow:hidden;
+    display:grid;place-items:center}
+  .thumb::before,.thumb::after{content:"";position:absolute;border-radius:50%;
+    border:1.5px solid rgba(255,255,255,.30);pointer-events:none}
+  .thumb::before{width:190px;height:190px;right:-64px;top:-96px}
+  .thumb::after{width:130px;height:130px;left:-46px;bottom:-72px}
+  .thumb .emoji{position:relative;z-index:1;font-size:60px;line-height:1;
+    filter:drop-shadow(0 12px 18px rgba(17,24,39,.28));
+    transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+  .proj .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.05em;
+    text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:13px}
+  .tag.green{background:#d1fae5;color:#047857}
+  .tag.amber{background:#fef3c7;color:#b45309}
+  .tag.purple{background:var(--tint);color:var(--purple-dark)}
+  .tag.cyan{background:#cffafe;color:#0e7490}
+  .tag.pink{background:#fce7f3;color:#be185d}
+  .proj .body{padding:24px;display:flex;flex-direction:column;flex:1}
+  .proj h3{font-size:19px;font-weight:600;margin-bottom:3px}
+  .proj .domain{color:var(--purple-dark);font-size:13.5px;font-weight:600}
+  .proj p{color:var(--muted);font-size:15px;margin-top:10px;flex:1}
+  .proj .facts{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px}
+  .proj .facts li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;font-weight:500}
+  .proj .facts li::before{content:"";flex:none;width:17px;height:17px;margin-top:3px;border-radius:50%;
+    background:var(--tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.5 5 9 9.5 3' fill='none' stroke='%237c3aed' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/10px no-repeat}
+  .visit{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:600;
+    text-decoration:none;color:var(--purple-dark);padding:8px 2px;min-height:44px;font-size:15px}
+  .visit:hover{text-decoration:underline}
+
+  /* About / process / skills */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;box-shadow:var(--shadow-sm)}
+  .card h3{font-size:21px;font-weight:600;margin-bottom:12px}
+  .card p{color:var(--muted)}
+  .card p+p{margin-top:12px}
+  .fact-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;
+    border-top:1px solid var(--line);font-size:15px}
+  .fact-row:first-child{border-top:none;padding-top:2px}
+  .fact-row span{color:var(--muted);font-weight:500}
+  .fact-row b{font-weight:600;text-align:right}
+  .fact-row a{color:var(--purple-dark);text-decoration:none}
+  .fact-row a:hover{text-decoration:underline}
+  .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;box-shadow:var(--shadow-sm)}
+  .step .num{width:44px;height:44px;border-radius:14px;background:var(--grad);color:#fff;
+    font-family:"Poppins",sans-serif;font-weight:700;font-size:17px;display:grid;place-items:center;margin-bottom:16px}
+  .step h3{font-size:18px;font-weight:600;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:15px}
+  .skills-wrap{display:flex;flex-wrap:wrap;gap:10px}
+  .skills-wrap span{background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:9px 18px;font-size:14.5px;font-weight:500;box-shadow:var(--shadow-sm)}
+  .skills-wrap span:hover{border-color:var(--purple);color:var(--purple-dark)}
+
+  /* Gradient banner / contact */
+  .banner{margin:84px 0 0;border-radius:30px;background:var(--grad);color:#fff;
+    padding:clamp(38px,6vw,60px);position:relative;overflow:hidden;
+    box-shadow:0 30px 60px rgba(124,58,237,.30)}
+  .banner::before,.banner::after{content:"";position:absolute;border:1.5px solid rgba(255,255,255,.28);border-radius:50%}
+  .banner::before{width:340px;height:340px;right:-110px;top:-160px}
+  .banner::after{width:210px;height:210px;left:-70px;bottom:-120px}
+  .banner-in{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:26px;
+    align-items:center;justify-content:space-between}
+  .banner h2{font-size:clamp(30px,4.6vw,44px);font-weight:700;max-width:15em}
+  .banner p{color:rgba(255,255,255,.88);margin-top:12px;max-width:36em;font-size:17px}
+  .banner .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .btn.on-grad{background:#fff;color:var(--purple-dark);box-shadow:0 14px 28px rgba(17,24,39,.18)}
+  .btn.ghost-grad{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn.whatsapp{background:#25D366;color:#064e3b;box-shadow:0 14px 28px rgba(17,24,39,.18)}
+
+  footer{margin-top:70px;border-top:1px solid var(--line);background:#fff;
+    padding:30px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .foot-in{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;color:var(--muted);font-size:14px}
+  .foot-in a{color:var(--purple-dark);text-decoration:none;font-weight:600}
+  .foot-in a:hover{text-decoration:underline}
+
+  /* ---------- Motion ---------- */
+  @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+  @keyframes blob-a{from{transform:translate(0,0) scale(1)}to{transform:translate(-56px,42px) scale(1.14)}}
+  @keyframes blob-b{from{transform:translate(0,0) scale(1.1)}to{transform:translate(64px,-38px) scale(.94)}}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+  @keyframes chip-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes pulse-dot{0%,100%{box-shadow:0 0 0 0 rgba(139,92,246,.45)}55%{box-shadow:0 0 0 7px rgba(139,92,246,0)}}
+  @keyframes grad-shift{from{background-position:0% 50%}to{background-position:100% 50%}}
+  @keyframes breathe{from{opacity:.28;transform:scale(1)}to{opacity:.68;transform:scale(1.16)}}
+  @keyframes ring-pulse{from{transform:scale(1);opacity:.75}to{transform:scale(1.07);opacity:1}}
+
+  .grad-text{background-size:200% 100%;animation:grad-shift 7s ease-in-out infinite alternate}
+
+  /* Nav underline + shine */
+  nav.links a:not(.talk){position:relative}
+  nav.links a:not(.talk)::after{content:"";position:absolute;left:13px;right:13px;bottom:5px;height:2.5px;
+    border-radius:99px;background:var(--grad);transform:scaleX(0);transform-origin:left;
+    transition:transform .32s cubic-bezier(.22,.61,.36,1)}
+  nav.links a:not(.talk):hover::after,nav.links a:not(.talk):focus-visible::after{transform:scaleX(1)}
+
+  /* Button shine sweep */
+  .btn,nav.links a.talk{position:relative;overflow:hidden;isolation:isolate}
+  .btn::after,nav.links a.talk::after{content:"";position:absolute;top:0;bottom:0;left:-90%;width:55%;z-index:1;
+    background:linear-gradient(105deg,transparent,rgba(255,255,255,.5),transparent);
+    transform:skewX(-20deg);transition:left .65s ease;pointer-events:none}
+  .btn:hover::after,.btn:focus-visible::after,
+  nav.links a.talk:hover::after,nav.links a.talk:focus-visible::after{left:135%}
+  .btn:active{transform:translateY(0) scale(.98)}
+  .email-btn{font-size:14.5px;padding-left:22px;padding-right:22px;overflow-wrap:anywhere}
+
+  /* Hero: drifting gradient blobs + entrance */
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(46px);pointer-events:none}
+  .hero::before{width:460px;height:460px;right:-120px;top:-160px;
+    background:radial-gradient(circle at 35% 35%,rgba(167,139,250,.55),rgba(139,92,246,.12) 68%,transparent 72%);
+    animation:blob-a 13s ease-in-out infinite alternate}
+  .hero::after{width:400px;height:400px;left:-140px;bottom:-170px;
+    background:radial-gradient(circle at 60% 40%,rgba(103,232,249,.5),rgba(6,182,212,.1) 68%,transparent 72%);
+    animation:blob-b 16s ease-in-out infinite alternate}
+  .hero-grid{position:relative;z-index:1}
+  .hero-grid>div:first-child>*{animation:rise .85s cubic-bezier(.22,.61,.36,1) both}
+  .hero-grid>div:first-child>*:nth-child(2){animation-delay:.1s}
+  .hero-grid>div:first-child>*:nth-child(3){animation-delay:.2s}
+  .hero-grid>div:first-child>*:nth-child(4){animation-delay:.3s}
+  .hero-grid>div:first-child>*:nth-child(5){animation-delay:.42s}
+  .badge .dot{animation:pulse-dot 2.4s ease-in-out infinite}
+  .portrait-wrap{animation:rise 1s cubic-bezier(.22,.61,.36,1) .18s both}
+  .portrait{animation:floaty 6.5s ease-in-out infinite}
+  .chip.c1{animation:chip-float 5.2s ease-in-out .6s infinite}
+  .chip.c2{animation:chip-float 5.8s ease-in-out 1.4s infinite}
+
+  /* Scroll reveal (classes added by JS; content stays visible without it) */
+  .reveal{opacity:0;transform:translateY(30px)}
+  .reveal.in{opacity:1;transform:none;
+    transition:opacity .75s ease,transform .75s cubic-bezier(.22,.61,.36,1)}
+
+  /* Skill cards: colour wash slowly breathing from the top-right */
+  .svc::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+    background:radial-gradient(90% 85% at 100% 0%,var(--accent-soft) 0%,transparent 72%);
+    transform-origin:100% 0;animation:breathe 7s ease-in-out infinite alternate}
+  .svc:nth-child(2)::before{animation-delay:1.2s}
+  .svc:nth-child(3)::before{animation-delay:2.4s}
+  .svc:nth-child(4)::before{animation-delay:.6s}
+  .svc:nth-child(5)::before{animation-delay:1.8s}
+  .svc .ic{transition:transform .3s ease}
+  .svc:hover .ic{transform:translateY(-3px) rotate(-4deg) scale(1.05)}
+
+  /* Card hover: lift + shine sweep (tilt added by JS on fine pointers) */
+  .step,.also-card,.card{position:relative;overflow:hidden;
+    transition:transform .22s ease,box-shadow .22s ease}
+  .step:hover,.also-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .svc::after,.proj::after,.step::after,.also-card::after,.card::after{content:"";position:absolute;
+    top:0;bottom:0;left:-85%;width:52%;z-index:2;pointer-events:none;
+    background:linear-gradient(105deg,transparent,rgba(255,255,255,.42),transparent);
+    transform:skewX(-18deg);transition:left .75s ease}
+  .svc:hover::after,.proj:hover::after,.step:hover::after,
+  .also-card:hover::after,.card:hover::after{left:135%}
+  .proj:hover .thumb .emoji{transform:scale(1.14) rotate(-5deg)}
+  .step .num{transition:transform .3s ease}
+  .step:hover .num{transform:rotate(-6deg) scale(1.08)}
+
+  /* Small lively touches */
+  .strip-item .ic{transition:transform .3s ease}
+  .strip-item:hover .ic{transform:translateY(-4px) rotate(-5deg)}
+  .skills-wrap span{transition:transform .2s ease,border-color .2s ease,color .2s ease}
+  .skills-wrap span:hover{transform:translateY(-3px)}
+  .view-all svg{transition:transform .25s ease}
+  .view-all:hover svg{transform:translateX(4px)}
+  .banner::before{animation:ring-pulse 8s ease-in-out infinite alternate}
+  .banner::after{animation:ring-pulse 9s ease-in-out 1.2s infinite alternate}
+
+  @media (max-width:980px){
+    /* Keep the portrait opposite the headline down to small-desktop /
+       tablet widths instead of stacking it below the fold */
+    .hero{padding:52px 0 46px;text-align:left}
+    .hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:36px}
+    .hero h1{font-size:clamp(38px,5.2vw,52px)}
+    .hero .lede{font-size:17px}
+    .hero-stats{gap:14px 28px;margin-top:34px}
+    .portrait-wrap{max-width:400px}
+    .chip.c1{left:-10px;bottom:84px}
+    .chip.c2{right:-8px;top:124px}
+    .svc-grid{grid-template-columns:1fr 1fr}
+    .svc,.svc.span3{grid-column:span 1}
+    .svc:last-child{grid-column:span 2}
+    .svc:last-child .svc-list{grid-template-columns:repeat(3,1fr);gap:12px}
+    .proj-grid,.also-grid{grid-template-columns:1fr 1fr}
+    .process-grid{grid-template-columns:1fr 1fr}
+    .about-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:720px){
+    /* Mobile: headline and buttons first, portrait right below them,
+       then the stats */
+    .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+    .hero-grid>div:first-child{display:contents}
+    .hero .badge{align-self:flex-start;order:1}
+    .hero h1{order:2}
+    .hero .lede{order:3}
+    .hero-actions{order:4}
+    .portrait-wrap{order:5;width:100%;max-width:400px;margin:38px auto 0}
+    .hero-stats{order:6;margin-top:36px}
+  }
+  @media (max-width:620px){
+    .hero{padding:42px 0 40px}
+    .svc-grid,.proj-grid,.also-grid,.process-grid{grid-template-columns:1fr}
+    .svc,.svc.span3,.svc:last-child{grid-column:span 1}
+    .svc.span3 .svc-list,.svc:last-child .svc-list{grid-template-columns:1fr}
+    .svc{padding:28px 24px 22px}
+    .svc .num{top:24px;right:24px}
+    .strip-in{padding:22px;justify-content:flex-start}
+    .strip-item{width:calc(50% - 13px)}
+    .chip.c1{left:8px;bottom:70px}
+    .chip.c2{right:8px;top:158px}
+    .hero-actions .btn{flex:1;justify-content:center;white-space:nowrap;padding-left:16px;padding-right:16px}
+    .banner .actions .btn{flex:1 1 100%;justify-content:center;white-space:nowrap}
+    section.block{padding:56px 0 4px}
+    .card{padding:26px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1!important;transform:none!important}
+  }
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="Ahmad Sultan — home">
-        <span class="brand-mark" aria-hidden="true">A</span>
-        <span class="brand-name">Ahmad Sultan</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation menu">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav" id="siteNav" aria-label="Primary">
-        <a href="#home" class="nav-link is-active">Home</a>
-        <a href="#about" class="nav-link">About</a>
-        <a href="#services" class="nav-link">Services</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#contact" class="nav-link">Contact</a>
-        <a href="#contact" class="btn btn-gradient btn-nav">Let&rsquo;s Talk</a>
-      </nav>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#home" aria-label="Ahmad Sultan — home">
+      <span class="mark">A</span> Ahmad Sultan
+    </a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="links" id="navLinks" aria-label="Sections">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a class="talk" href="mailto:ahmadsultan.ecom@gmail.com">Let&rsquo;s Talk</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="dot"></span>Digital Solutions Consultant</span>
+        <h1>Grow Your Business with <span class="grad-text">Smart Digital Solutions</span></h1>
+        <p class="lede">I help businesses automate operations, get more traffic, build e-commerce stores, secure their websites and create modern web experiences.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View My Work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn white" href="#contact">Contact Me</a>
+        </div>
+        <div class="hero-stats" aria-label="Track record">
+          <div class="hs"><b class="grad-text" data-count="11000" data-suffix="+">11,000+</b><span>Keywords researched</span></div>
+          <div class="hs"><b class="grad-text" data-count="200" data-suffix="+">200+</b><span>Digital products created</span></div>
+          <div class="hs"><b class="grad-text" data-count="100" data-suffix="+">100+</b><span>Niches researched</span></div>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait">
+          <img class="photo" src="data:image/jpeg;base64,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" alt="Ahmad Sultan" width="460" height="460" />
+          <div class="initials"><b>Ahmad Sultan</b></div>
+        </div>
+        <div class="chip c1">
+          <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+          <span>SEO Growth<small>11,000+ keywords researched</small></span>
+        </div>
+        <div class="chip c2">
+          <span class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+          <span>Secure Websites<small>Authorized testing only</small></span>
+        </div>
+      </div>
     </div>
-  </header>
+  </div>
 
-  <main id="main">
-    <!-- ================= HERO (reference layout) ================= -->
-    <section class="hero" id="home">
-      <div class="hero-blob hero-blob-a" aria-hidden="true"></div>
-      <div class="hero-blob hero-blob-b" aria-hidden="true"></div>
-      <div class="hero-blob hero-blob-c" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="hero-label">Digital Solutions Consultant</p>
-          <h1>Grow Your Business with <span class="grad-text">Smart Digital Solutions</span></h1>
-          <p class="hero-lead">I help businesses automate operations, get more traffic, build high-converting online stores, secure their websites and create modern web experiences.</p>
-          <div class="hero-actions">
-            <a class="btn btn-gradient" href="#projects">View My Work</a>
-            <a class="btn btn-outline" href="#contact">Contact Me</a>
-          </div>
-        </div>
-        <div class="hero-photo-wrap reveal">
-          <div class="hero-photo-arch">
-            <img src="https://github.com/AhmadSu1tan.png" alt="Ahmad Sultan" width="460" height="460" fetchpriority="high">
-            <span class="hero-name-badge">Ahmad Sultan</span>
-          </div>
-          <span class="hero-photo-ring" aria-hidden="true"></span>
-        </div>
-      </div>
-
-      <!-- Icon strip -->
-      <div class="container">
-        <ul class="icon-strip reveal" aria-label="What I help you do">
-          <li><span class="strip-ico ico-violet" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span> Grow</li>
-          <li><span class="strip-ico ico-cyan" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></span> Automate</li>
-          <li><span class="strip-ico ico-teal" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span> Secure</li>
-          <li><span class="strip-ico ico-pink" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span> Sell Online</li>
-          <li><span class="strip-ico ico-amber" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span> Build</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ================= SERVICES (reference 3 + 2 layout) ================= -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-head reveal">
-          <h2>My Services</h2>
-          <p>End-to-end digital solutions for modern businesses.</p>
-        </div>
-
-        <div class="services-row services-row-3">
-          <article class="service-card service-card-main card-seo reveal">
-            <span class="service-ico ico-cyan" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span>
-            <h3>SEO</h3>
-            <p>Rank higher and get more organic traffic.</p>
-            <p class="service-proof">11,000+ keywords researched &middot; live tool website with SEO content structure</p>
-            <ul class="chip-list"><li>Keyword research</li><li>Technical SEO</li><li>On-page optimisation</li><li>Site audits</li></ul>
-          </article>
-          <article class="service-card service-card-main card-content reveal">
-            <span class="service-ico ico-rose" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.004L7.368 18.632a2 2 0 0 1-.852.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.852z"/></svg></span>
-            <h3>Content Writing</h3>
-            <p>SEO articles and website copy that ranks and sells.</p>
-            <p class="service-proof">900–1,100 word product articles &middot; keyword-led structure</p>
-            <ul class="chip-list"><li>SEO articles</li><li>Product writing</li><li>Website copy</li><li>Content planning</li></ul>
-          </article>
-          <article class="service-card service-card-main card-niche reveal">
-            <span class="service-ico ico-green" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
-            <h3>Niche Research</h3>
-            <p>Find a market you can actually win, backed by data.</p>
-            <p class="service-proof">100+ niches researched &middot; volume &amp; competition analysis</p>
-            <ul class="chip-list"><li>AdSense niches</li><li>Micro-niches</li><li>Competitor checks</li><li>Opportunity reports</li></ul>
-          </article>
-        </div>
-
-        <div class="services-row services-row-2">
-          <article class="service-card service-card-main card-ecom reveal">
-            <span class="service-ico ico-pink" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
-            <h3>E-commerce Product Research</h3>
-            <p>Know what to sell before you create it — demand, keyword and competition research for digital products, delivered as clear opportunity insights. No hype and no guaranteed-winner promises.</p>
-            <p class="service-proof">11,000+ keywords researched &middot; 200+ digital products created</p>
-            <ul class="chip-list"><li>Digital product research</li><li>Keyword demand</li><li>Competition analysis</li><li>Listing insights</li></ul>
-          </article>
-          <article class="service-card service-card-main card-web reveal">
-            <span class="service-ico ico-amber" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span>
-            <h3>Web Development</h3>
-            <p>Fast, modern websites and web apps your customers enjoy using — business sites, redesigns and full-stack applications, built mobile-first and ready to rank.</p>
-            <p class="service-proof">Live business sites &amp; stores &middot; mobile-first builds</p>
-            <ul class="chip-list"><li>Business websites</li><li>Redesigns</li><li>Online stores</li><li>Mobile-first design</li></ul>
-          </article>
-        </div>
-
-        <p class="services-label">Additional Expertise</p>
-        <div class="services-row services-row-3">
-          <article class="service-card service-card-small reveal">
-            <span class="service-ico ico-violet" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg></span>
-            <h3>AI Automation</h3>
-            <p>Automate repetitive work and save hours every week.</p>
-            <ul class="chip-list"><li>Workflows</li><li>AI assistants</li><li>Time-saving automation</li></ul>
-          </article>
-          <article class="service-card service-card-small reveal">
-            <span class="service-ico ico-indigo" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>
-            <h3>E-commerce Stores</h3>
-            <p>Build, optimise and grow your online store.</p>
-            <ul class="chip-list"><li>Store setup</li><li>Catalog</li><li>Conversion design</li></ul>
-          </article>
-          <article class="service-card service-card-small reveal">
-            <span class="service-ico ico-teal" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>
-            <h3>Pentesting</h3>
-            <p>Identify and fix security vulnerabilities — authorized testing only, with written permission, an agreed scope and a clear report with fixes.</p>
-            <ul class="chip-list"><li>Web app testing</li><li>Vulnerability checks</li><li>Reports with fixes</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= RECENT PROJECTS (reference layout) ================= -->
-    <section class="section section-soft" id="projects">
-      <div class="container">
-        <div class="section-head section-head-row reveal">
-          <div>
-            <h2>Recent Projects</h2>
-            <p>A look at some of my recent work and results.</p>
-          </div>
-          <a class="view-all" href="#all-projects">View All <span aria-hidden="true">&rarr;</span></a>
-        </div>
-
-        <div class="projects-row">
-          <article class="project-card reveal">
-            <div class="project-thumb thumb-violet"><span class="thumb-emoji" aria-hidden="true">📚</span><span class="thumb-browser"><i></i><i></i><i></i></span></div>
-            <div class="project-body">
-              <span class="status-badge status-live">Live Website</span>
-              <h3>French Word-Game Tool Website</h3>
-              <p><strong>Problem:</strong> a niche tool site needed structure to rank. <strong>Solution:</strong> built and SEO-managed end to end with keyword-led content architecture. <strong>Result:</strong> a live tool website with SEO content structure.</p>
-              <ul class="chip-list"><li>SEO</li><li>Content structure</li><li>Live website</li></ul>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-thumb thumb-pink"><span class="thumb-emoji" aria-hidden="true">🛍️</span><span class="thumb-browser"><i></i><i></i><i></i></span></div>
-            <div class="project-body">
-              <span class="status-badge status-live">Live Store</span>
-              <h3>Digital Products E-commerce Store</h3>
-              <p><strong>Problem:</strong> product listings went stale fast. <strong>Solution:</strong> a live digital products store, mobile-first, with a clear catalog and simple buying journey.</p>
-              <ul class="chip-list"><li>E-commerce</li><li>Live store</li><li>Mobile-first</li></ul>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <div class="project-thumb thumb-cyan"><span class="thumb-emoji" aria-hidden="true">🎤</span><span class="thumb-browser"><i></i><i></i><i></i></span></div>
-            <div class="project-body">
-              <span class="status-badge status-build">Active Build</span>
-              <h3>AI Meeting &amp; Lecture Assistant</h3>
-              <p><strong>Problem:</strong> long meetings and lectures are hard to revisit. <strong>Solution:</strong> private AI transcription, summaries and chat with your transcripts — private by design.</p>
-              <ul class="chip-list"><li>Private AI</li><li>Speech-to-text</li><li>Summaries</li></ul>
-            </div>
-          </article>
-        </div>
-
-        <div id="all-projects" class="all-projects">
-          <div class="filter-row reveal" role="group" aria-label="Filter all projects by category">
-            <button class="filter-btn is-active" data-filter="all" aria-pressed="true">All Work</button>
-            <button class="filter-btn" data-filter="seo" aria-pressed="false">SEO</button>
-            <button class="filter-btn" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
-            <button class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
-            <button class="filter-btn" data-filter="security" aria-pressed="false">Security</button>
-            <button class="filter-btn" data-filter="web" aria-pressed="false">Web Apps</button>
-          </div>
-          <div class="projects-grid" id="projectsGrid">
-            <article class="project-card reveal" data-category="seo web">
-              <div class="project-thumb thumb-violet"><span class="thumb-emoji" aria-hidden="true">📚</span></div>
-              <div class="project-body">
-                <span class="status-badge status-live">Live Website</span>
-                <h3>French Word-Game Tool Website</h3>
-                <p><strong>Problem:</strong> a growing tool website needed a ranking structure. <strong>Solution:</strong> technical SEO, content architecture and ongoing ranking work on a live tool website with SEO content structure.</p>
-                <ul class="chip-list"><li>SEO</li><li>Content architecture</li><li>Live website</li></ul>
-              </div>
-            </article>
-            <article class="project-card reveal" data-category="ecommerce web">
-              <div class="project-thumb thumb-pink"><span class="thumb-emoji" aria-hidden="true">🛍️</span></div>
-              <div class="project-body">
-                <span class="status-badge status-live">Live Store</span>
-                <h3>Digital Products E-commerce Store</h3>
-                <p><strong>Problem:</strong> a growing catalog was hard to keep updated. <strong>Solution:</strong> a live digital products store, mobile-first, with an organised catalog and a simple Buy Now journey.</p>
-                <ul class="chip-list"><li>E-commerce</li><li>Live store</li><li>Mobile-first</li></ul>
-              </div>
-            </article>
-            <article class="project-card reveal" data-category="ai web">
-              <div class="project-thumb thumb-cyan"><span class="thumb-emoji" aria-hidden="true">🎤</span></div>
-              <div class="project-body">
-                <span class="status-badge status-build">Active Build</span>
-                <h3>AI Meeting &amp; Lecture Assistant</h3>
-                <p><strong>Problem:</strong> meeting knowledge gets lost in recordings. <strong>Solution:</strong> records, transcribes locally for privacy, summarises and lets you chat with the transcript.</p>
-                <ul class="chip-list"><li>Private AI</li><li>Speech-to-text</li><li>Summaries</li></ul>
-              </div>
-            </article>
-            <article class="project-card reveal" data-category="ecommerce web">
-              <div class="project-thumb thumb-amber"><span class="thumb-emoji" aria-hidden="true">👕</span></div>
-              <div class="project-body">
-                <span class="status-badge status-build">Full-Stack Build</span>
-                <h3>Full-Stack Clothing E-commerce Platform</h3>
-                <p><strong>Problem:</strong> a clothing brand needed a store it could run day to day. <strong>Solution:</strong> complete online store platform — catalog, custom sizes, cart, cash-on-delivery checkout and admin panel.</p>
-                <ul class="chip-list"><li>Online store</li><li>Cart &amp; checkout</li><li>Admin panel</li></ul>
-              </div>
-            </article>
-            <article class="project-card reveal" data-category="security ai">
-              <div class="project-thumb thumb-teal"><span class="thumb-emoji" aria-hidden="true">🛡️</span></div>
-              <div class="project-body">
-                <span class="status-badge status-concept">Concept — In Development</span>
-                <h3>Web Security Assessment Platform</h3>
-                <p><strong>Problem:</strong> small teams lack a structured way to find website weaknesses. <strong>Solution:</strong> platform concept with structured scanning, security testing, risk prioritisation and remediation guidance.</p>
-                <ul class="chip-list"><li>Security testing</li><li>Risk scoring</li><li>Automation</li></ul>
-              </div>
-            </article>
-            <article class="project-card reveal" data-category="ai">
-              <div class="project-thumb thumb-indigo"><span class="thumb-emoji" aria-hidden="true">🎓</span></div>
-              <div class="project-body">
-                <span class="status-badge status-concept">Proposed — Academic Project</span>
-                <h3>AI-Powered Grading System</h3>
-                <p><strong>Problem:</strong> manual grading is inconsistent and feedback is thin. <strong>Solution:</strong> proposed AI-supported grading with student feedback and performance analysis.</p>
-                <ul class="chip-list"><li>System design</li><li>AI assessment</li><li>Testing</li></ul>
-              </div>
-            </article>
-          </div>
-          <p class="projects-note reveal">Project names and links are kept private, so these are anonymized case studies — every metric and status label (live, in development or concept) is real. Ask me on a call and I&rsquo;ll walk you through the details.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= LET'S WORK TOGETHER (reference banner) ================= -->
-    <section class="section banner-section" id="contact">
-      <div class="container">
-        <div class="cta-banner reveal">
-          <div class="cta-copy">
-            <h2>Let&rsquo;s Work Together</h2>
-            <p>Have a project in mind? Let&rsquo;s build something amazing together.</p>
-            <p class="cta-email"><a href="mailto:ahmadsultan.ecom@gmail.com">ahmadsultan.ecom@gmail.com</a> &middot; Dar es Salaam, Tanzania &middot; Working with clients online</p>
-          </div>
-          <div class="cta-actions"><a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmadsultan.ecom@gmail.com&su=Project%20Enquiry" target="_blank" rel="noopener">Email Me Directly</a><a class="btn btn-whatsapp" href="https://wa.me/255740030165" target="_blank" rel="noopener"><svg class="ico-svg wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> WhatsApp Me</a></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= ABOUT ================= -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">About Me</span>
-          <h2>Technology with a business purpose</h2>
-          <p>I don&rsquo;t just build websites — I build digital systems that bring customers, save time and stay secure.</p>
-        </div>
-        <div class="about-grid">
-          <div class="about-copy reveal">
-            <p>I&rsquo;m Ahmad Sultan, a digital solutions consultant based in <strong>Dar es Salaam, Tanzania</strong>, working with businesses online. My background combines software development, cybersecurity studies, e-commerce operations and search marketing — so I look at every project from three angles at once: <strong>will it grow, will it convert, and is it secure?</strong></p>
-            <p>I run live websites and an online store myself, research markets with real keyword and product data, and build AI tools that automate repetitive work. That hands-on experience means my advice is practical, measured and honest.</p>
-            <dl class="stats-row" aria-label="Experience highlights">
-              <div class="stat"><dt>11,000+</dt><dd>Keywords researched</dd></div>
-              <div class="stat"><dt>200+</dt><dd>Digital products created</dd></div>
-              <div class="stat"><dt>100+</dt><dd>Niches researched</dd></div>
-            </dl>
-            <blockquote class="about-quote">&ldquo;I don&rsquo;t just learn technology. I build with it, experiment with it, and use it to solve real problems.&rdquo;</blockquote>
-          </div>
-          <div class="about-cards">
-            <article class="mini-card reveal"><span class="mini-ico ico-violet" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span><h3>Education</h3><p>Diploma in DBIT at NCC, now studying cybersecurity with a focus on web application security.</p></article>
-            <article class="mini-card reveal"><span class="mini-ico ico-cyan" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg></span><h3>Development</h3><p>Modern websites and web applications with clean design, useful features and admin panels.</p></article>
-            <article class="mini-card reveal"><span class="mini-ico ico-pink" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span><h3>E-commerce</h3><p>I operate my own digital store and have created 200+ digital products backed by market research.</p></article>
-            <article class="mini-card reveal"><span class="mini-ico ico-teal" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Security</h3><p>Penetration testing and vulnerability assessment — always with permission.</p></article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PROCESS ================= -->
-    <section class="section section-soft" id="process">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">How I Work</span>
-          <h2>A simple, transparent process</h2>
-          <p>No jargon, no surprises — you always know what happens next.</p>
-        </div>
-        <ol class="process-grid">
-          <li class="process-card reveal"><span class="process-num">1</span><h3>Understand</h3><p>We talk about your business, your customers and what success looks like. I research your market and competitors with real data.</p></li>
-          <li class="process-card reveal"><span class="process-num">2</span><h3>Plan</h3><p>You get a clear plan: what will be built or improved, in what order, and what it should achieve. You approve before work starts.</p></li>
-          <li class="process-card reveal"><span class="process-num">3</span><h3>Build &amp; Test</h3><p>I build in small, visible steps, test on real devices, and check security and performance before anything goes live.</p></li>
-          <li class="process-card reveal"><span class="process-num">4</span><h3>Grow &amp; Support</h3><p>After launch we measure results, improve what matters and keep your site fast, visible and secure.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= SKILLS ================= -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Skills &amp; Tools</span>
-          <h2>What I work with</h2>
-          <p>Grouped by area, with honest labels for where I&rsquo;m building, experienced or still learning.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card reveal"><div class="skill-head"><h3><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg> SEO &amp; Content</h3><span class="skill-level">Experienced</span></div><ul class="chip-list"><li>Keyword research</li><li>Technical SEO</li><li>SEO articles</li><li>Content writing</li><li>Search Console</li></ul></article>
-          <article class="skill-card reveal"><div class="skill-head"><h3><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> Research</h3><span class="skill-level">Experienced</span></div><ul class="chip-list"><li>Niche research</li><li>Product research</li><li>Keyword demand</li><li>Competitor analysis</li></ul></article>
-          <article class="skill-card reveal"><div class="skill-head"><h3><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> E-commerce</h3><span class="skill-level">Experienced</span></div><ul class="chip-list"><li>Store management</li><li>Catalog &amp; pricing</li><li>Digital products</li><li>Conversion design</li></ul></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= EDUCATION ================= -->
-    <section class="section section-soft" id="education">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Education</span>
-          <h2>My learning journey</h2>
-          <p>From business and IT fundamentals to cybersecurity — always building on the last step.</p>
-        </div>
-        <ol class="timeline">
-          <li class="timeline-item reveal"><span class="timeline-dot" aria-hidden="true"></span><h3>Primary Education</h3><p>Where the foundation started.</p></li>
-          <li class="timeline-item reveal"><span class="timeline-dot" aria-hidden="true"></span><h3>Secondary Education</h3><p>First serious contact with computers and problem solving.</p></li>
-          <li class="timeline-item reveal"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-place">NCC</p><h3>Diploma in DBIT</h3><p>Business and information technology fundamentals, systems and development.</p></li>
-          <li class="timeline-item reveal"><span class="timeline-dot" aria-hidden="true"></span><p class="timeline-place">Current</p><h3>Cybersecurity Studies</h3><p>Focused on web application security, penetration testing and secure development.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= GITHUB / NETWORK ================= -->
-    <section class="section" id="network">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Code &amp; Network</span>
-          <h2>See my work and connect</h2>
-        </div>
-        <div class="network-grid">
-          <article class="network-card reveal">
-            <span class="service-ico ico-violet" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span>
-            <h3>GitHub</h3>
-            <p>Explore my repositories and ongoing builds, including this portfolio&rsquo;s source code and deployment setup.</p>
-            <p class="network-handle">@AhmadSu1tan</p>
-            <a class="btn btn-gradient" href="https://github.com/AhmadSu1tan" target="_blank" rel="noopener">Explore My GitHub <span aria-hidden="true">&#8599;</span></a>
-          </article>
-          <article class="network-card reveal">
-            <span class="service-ico ico-cyan" aria-hidden="true"><svg class="ico-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
-            <h3>Email</h3>
-            <p>Open to conversations and collaboration across SEO, content, research, web development, AI automation and e-commerce.</p>
-            <p class="network-handle">ahmadsultan.ecom@gmail.com</p>
-            <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmadsultan.ecom@gmail.com&su=Project%20Enquiry" target="_blank" rel="noopener">Email Me Directly</a>
-          </article>
-          <article class="network-card reveal">
-            <span class="service-ico ico-whatsapp" aria-hidden="true"><svg class="ico-svg wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
-            <h3>WhatsApp</h3>
-            <p>Prefer a quick chat? Message me on WhatsApp and I&rsquo;ll reply as soon as I can.</p>
-            <p class="network-handle">+255 740 030 165</p>
-            <a class="btn btn-whatsapp" href="https://wa.me/255740030165" target="_blank" rel="noopener"><svg class="ico-svg wa-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> Chat on WhatsApp</a>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-wrap">
-      <a class="brand" href="#home" aria-label="Ahmad Sultan — back to top">
-        <span class="brand-mark" aria-hidden="true">A</span>
-        <span class="brand-name">Ahmad Sultan</span>
-      </a>
-      <p class="footer-tagline">SEO &middot; Content Writing &middot; Niche Research &middot; Product Research &middot; Web Development</p>
-      <nav class="footer-nav" aria-label="Footer">
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="#top">Back to top &uarr;</a>
-      </nav>
-      <p class="footer-copy">&copy; <span id="year">2026</span> Ahmad Sultan. Built with care, deployed via GitHub &amp; Vercel.</p>
+  <!-- Icon strip -->
+  <div class="wrap strip" aria-label="What I help you do">
+    <div class="strip-in">
+      <span class="strip-item"><span class="ic purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>Grow</span>
+      <span class="strip-item"><span class="ic cyan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></span>Automate</span>
+      <span class="strip-item"><span class="ic pink"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>Secure</span>
+      <span class="strip-item"><span class="ic amber"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M9 21v-6h6v6"/></svg></span>Sell Online</span>
+      <span class="strip-item"><span class="ic green"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></span>Build</span>
     </div>
-  </footer>
+  </div>
 
-  <script src="js/main.js" defer></script>
+  <!-- ================= SERVICES ================= -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">What I Do</span>
+        <h2>My Services</h2>
+        <p>End-to-end digital solutions for modern businesses.</p>
+      </div>
+
+      <div class="svc-grid">
+        <article class="svc" style="--accent-soft:#EDE9FE;--accent-ink:#7c3aed">
+          <span class="num" aria-hidden="true">01</span>
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11h6M11 8v6"/></svg></span>
+          <h3>SEO</h3>
+          <p>Reach higher and get more organic traffic — so customers find you first on Google.</p>
+          <ul class="svc-list">
+            <li>Keyword research &amp; mapping</li>
+            <li>Technical SEO audit &amp; fixes</li>
+            <li>On-page structure that ranks</li>
+          </ul>
+          <span class="proof">11,000+ keywords researched</span>
+        </article>
+        <article class="svc" style="--accent-soft:#cffafe;--accent-ink:#0e7490">
+          <span class="num" aria-hidden="true">02</span>
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+          <h3>Content Writing</h3>
+          <p>Articles and website copy written around real search intent — structured to rank and to sell.</p>
+          <ul class="svc-list">
+            <li>SEO articles &amp; blog posts</li>
+            <li>Website &amp; landing-page copy</li>
+            <li>Product descriptions that convert</li>
+          </ul>
+          <span class="proof">Search-intent first writing</span>
+        </article>
+        <article class="svc" style="--accent-soft:#fce7f3;--accent-ink:#be185d">
+          <span class="num" aria-hidden="true">03</span>
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+          <h3>Niche Research</h3>
+          <p>Find a niche you can actually rank and earn in — checked with data before you build anything.</p>
+          <ul class="svc-list">
+            <li>Demand &amp; competition data</li>
+            <li>Monetisation potential checked</li>
+            <li>Clear go / no-go verdict</li>
+          </ul>
+          <span class="proof">100+ niches researched</span>
+        </article>
+        <article class="svc span3" style="--accent-soft:#fef3c7;--accent-ink:#b45309">
+          <span class="num" aria-hidden="true">04</span>
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4ZM3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span>
+          <h3>E-commerce Product Research</h3>
+          <p>Winning digital and physical products found through keyword demand and competitor analysis — so your listings start where buyers already are, not where you hope they will be.</p>
+          <ul class="svc-list">
+            <li>Keyword demand analysis</li>
+            <li>Competitor listing breakdown</li>
+            <li>Winning product shortlist</li>
+          </ul>
+          <span class="proof">200+ digital products created</span>
+        </article>
+        <article class="svc span3" style="--accent-soft:#d1fae5;--accent-ink:#047857">
+          <span class="num" aria-hidden="true">05</span>
+          <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+          <h3>Web Development</h3>
+          <p>Modern, fast and scalable websites — business sites, redesigns and full-stack web apps, deployed and maintained end to end so you never chase a developer for fixes.</p>
+          <ul class="svc-list">
+            <li>Business websites &amp; redesigns</li>
+            <li>Full-stack web applications</li>
+            <li>Deployment &amp; ongoing support</li>
+          </ul>
+          <span class="proof">Live sites in production</span>
+        </article>
+      </div>
+
+      <div class="also">
+        <h3>Additional Expertise</h3>
+        <div class="also-grid">
+          <div class="also-card">
+            <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
+            <div><h4>AI Automation</h4><p>Automate tasks and workflows with AI — local-first where privacy matters.</p></div>
+          </div>
+          <div class="also-card">
+            <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9h18M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M9 21v-6h6v6"/></svg></span>
+            <div><h4>E-commerce Stores</h4><p>Build, optimize and grow your online store with a checkout customers finish.</p></div>
+          </div>
+          <div class="also-card">
+            <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10Z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span>
+            <div><h4>Pentesting</h4><p>Identify and fix security vulnerabilities — authorized testing only, with written permission.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="sec-row">
+        <div class="sec-head">
+          <span class="label">Portfolio</span>
+          <h2>Recent Projects</h2>
+          <p>A look at some of my recent work and results. Project and client names are withheld for confidentiality.</p>
+        </div>
+        <a class="view-all" href="https://github.com/AhmadSu1tan" target="_blank" rel="noopener">View All
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <div class="proj-grid">
+        <article class="proj">
+          <div class="thumb" style="background:linear-gradient(135deg,#8B5CF6,#6366f1)"><span class="emoji" aria-hidden="true">📚</span></div>
+          <div class="body">
+            <span class="tag green">Live Website</span>
+            <h3>French Word-Game Tool Website</h3>
+            <span class="domain">Live website · Name withheld</span>
+            <p>A French word-game and anagram tool website — designed, built and SEO-managed end to end, with a page for every search players actually make.</p>
+            <ul class="facts">
+              <li>Every page structured for Google</li>
+              <li>Fast, tool-first pages that answer instantly</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb" style="background:linear-gradient(135deg,#ec4899,#a855f7)"><span class="emoji" aria-hidden="true">🛍️</span></div>
+          <div class="body">
+            <span class="tag green">Live Store</span>
+            <h3>Digital Products E-commerce Store</h3>
+            <span class="domain">Live store · Name withheld</span>
+            <p>A live e-commerce funnel store with a premium design. Products sync automatically every hour and every Buy Now button goes straight to checkout.</p>
+            <ul class="facts">
+              <li>Products synced automatically, every hour</li>
+              <li>Mobile-first design</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb" style="background:linear-gradient(135deg,#0ea5e9,#06B6D4)"><span class="emoji" aria-hidden="true">🎤</span></div>
+          <div class="body">
+            <span class="tag amber">Active Build</span>
+            <h3>AI Meeting &amp; Lecture Assistant</h3>
+            <span class="domain">Local AI · Privacy-first</span>
+            <p>Records meetings and lectures, transcribes them locally, summarises with AI — and lets you chat with the transcript for decisions and action items.</p>
+            <ul class="facts">
+              <li>Local transcription with faster-whisper</li>
+              <li>Private, on-device AI summaries</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb" style="background:linear-gradient(135deg,#f59e0b,#f97316)"><span class="emoji" aria-hidden="true">👕</span></div>
+          <div class="body">
+            <span class="tag purple">Full-Stack Platform</span>
+            <h3>Full-Stack Clothing E-commerce Platform</h3>
+            <span class="domain">Full-stack e-commerce platform</span>
+            <p>A full-stack e-commerce platform with catalog, cart, cash-on-delivery checkout and an admin panel for products and orders.</p>
+            <ul class="facts">
+              <li>Catalog, cart &amp; COD checkout</li>
+              <li>Admin panel for products &amp; orders</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb" style="background:linear-gradient(135deg,#334155,#6366f1)"><span class="emoji" aria-hidden="true">🛡️</span></div>
+          <div class="body">
+            <span class="tag cyan">Concept · In Development</span>
+            <h3>Web Security Assessment Platform</h3>
+            <span class="domain">Security platform concept</span>
+            <p>A security platform concept for scanning, structured security testing and risk prioritisation — turning findings into a fix-first list a business can act on.</p>
+            <ul class="facts">
+              <li>Scanning &amp; security testing</li>
+              <li>Labelled honestly: in development</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="thumb" style="background:linear-gradient(135deg,#10b981,#06B6D4)"><span class="emoji" aria-hidden="true">📝</span></div>
+          <div class="body">
+            <span class="tag pink">Proposed Project</span>
+            <h3>AI-Powered Grading System</h3>
+            <span class="domain">Proposed · Academic concept</span>
+            <p>A proposed AI-assisted grading system designed to make assessment faster and more consistent for teachers, with human review in the loop.</p>
+            <ul class="facts">
+              <li>AI-assisted, human-reviewed</li>
+              <li>Labelled honestly: proposed</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">About Me</span>
+        <h2>Building, Growing &amp; <span class="grad-text">Securing</span> Digital Businesses</h2>
+        <p>One partner for your website, your traffic, your store and your security.</p>
+      </div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Hi, I&rsquo;m Ahmad</h3>
+          <p>I&rsquo;m a digital solutions consultant in Dar es Salaam, Tanzania, working with clients online and remotely worldwide. I design, build, rank and secure websites end to end — from SEO and content that get you found, to e-commerce stores that sell, AI automation that removes repetitive work, and authorized security testing with a clear report and fixes.</p>
+          <p>Everything starts from research: real keyword demand, real competition, real numbers — then a design you approve before the full build. Live proof includes a tool website built for Google, a store that syncs its products every hour, and 200+ digital products created from keyword research.</p>
+        </div>
+        <div class="card">
+          <div class="fact-row"><span>Location</span><b>Dar es Salaam, Tanzania</b></div>
+          <div class="fact-row"><span>Working</span><b>Remotely, worldwide</b></div>
+          <div class="fact-row"><span>Focus</span><b>SEO · Stores · Web · AI</b></div>
+          <div class="fact-row"><span>GitHub</span><b><a href="https://github.com/AhmadSu1tan" target="_blank" rel="noopener">github.com/AhmadSu1tan</a></b></div>
+          <div class="fact-row"><span>Email</span><b><a href="mailto:ahmadsultan.ecom@gmail.com">ahmadsultan.ecom@gmail.com</a></b></div>
+          <div class="fact-row"><span>WhatsApp</span><b><a href="https://wa.me/255740030165" target="_blank" rel="noopener">+255 740 030 165</a></b></div>
+          <div class="fact-row"><span>Security testing</span><b>Written permission only</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="block" id="process">
+    <div class="wrap">
+      <div class="sec-head center">
+        <span class="label">How I Work</span>
+        <h2>A Simple, Clear Process</h2>
+        <p>You approve each step — no surprises, no guesswork.</p>
+      </div>
+      <div class="process-grid">
+        <div class="step"><span class="num">1</span><h3>Discover</h3>
+          <p>We talk about your business, your customers and what success looks like for you.</p></div>
+        <div class="step"><span class="num">2</span><h3>Research</h3>
+          <p>Keywords, niches, products and competitors checked with real data before anything is built.</p></div>
+        <div class="step"><span class="num">3</span><h3>Build</h3>
+          <p>Design first for your approval, then the full website, store, content or automation.</p></div>
+        <div class="step"><span class="num">4</span><h3>Launch &amp; Grow</h3>
+          <p>Deployment, SEO setup and ongoing improvements so traffic and sales keep growing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS & EDUCATION ================= -->
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="sec-head" style="margin-bottom:22px">
+            <span class="label">Skills &amp; Tools</span>
+            <h2>What I Work With</h2>
+          </div>
+          <div class="skills-wrap">
+            <span>SEO</span><span>Content Writing</span><span>Niche Research</span>
+            <span>E-commerce Product Research</span><span>Web Development</span>
+            <span>AI Automation</span><span>E-commerce Stores</span><span>Pentesting</span>
+            <span>Keyword Research</span><span>Technical SEO</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Education &amp; Learning</h3>
+          <p>Self-employed digital consultant since January 2025, continuously training in SEO, e-commerce research, AI automation and web security — and applying every method on live websites and stores first.</p>
+          <p>Code and projects are on GitHub: <a href="https://github.com/AhmadSu1tan" target="_blank" rel="noopener" style="color:var(--purple-dark);font-weight:600;text-decoration:none">github.com/AhmadSu1tan</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT BANNER ================= -->
+  <section class="wrap" id="contact">
+    <div class="banner">
+      <div class="banner-in">
+        <div>
+          <h2>Let&rsquo;s Work Together</h2>
+          <p>Have a project in mind? Tell me about your business and what you want your website, store or traffic to do — I&rsquo;ll reply with a clear plan.</p>
+          <p style="font-size:15px;margin-top:14px"><a href="mailto:ahmadsultan.ecom@gmail.com" style="text-decoration:underline;text-underline-offset:3px">ahmadsultan.ecom@gmail.com</a> · Dar es Salaam, Tanzania · Working with clients online</p>
+        </div>
+        <div class="actions">
+          <a class="btn on-grad" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ahmadsultan.ecom@gmail.com&amp;su=Project%20Enquiry" target="_blank" rel="noopener">Email Me Directly
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn whatsapp" href="https://wa.me/255740030165" target="_blank" rel="noopener" aria-label="Chat on WhatsApp: +255 740 030 165">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.25 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></svg>
+            WhatsApp</a>
+          <a class="btn ghost-grad email-btn" href="mailto:ahmadsultan.ecom@gmail.com">ahmadsultan.ecom@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>© <span id="year">2026</span> Ahmad Sultan — Digital Solutions Consultant</span>
+    <span>Dar es Salaam, Tanzania · Working with clients online · <a href="https://github.com/AhmadSu1tan" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:ahmadsultan.ecom@gmail.com">ahmadsultan.ecom@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+  /* Mobile menu */
+  (function(){
+    var burger = document.getElementById('burger');
+    var links = document.getElementById('navLinks');
+    burger.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
+    links.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        links.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  })();
+
+  /* Motion: scroll reveal, animated counters, card tilt */
+  (function(){
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+
+    /* Scroll-reveal with a gentle stagger inside each group */
+    var targets = document.querySelectorAll(
+      '.strip-in,.sec-head,.svc,.also h3,.also-card,.view-all,.proj,' +
+      '.about-grid > .card,.step,.skills-wrap span,.banner');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){
+          if (!entry.isIntersecting) return;
+          var el = entry.target;
+          io.unobserve(el);
+          el.classList.add('in');
+          var delay = parseInt(el.getAttribute('data-delay') || '0', 10);
+          setTimeout(function(){
+            el.classList.remove('reveal','in');
+            el.style.transitionDelay = '';
+          }, 850 + delay);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+      targets.forEach(function(el){
+        var siblings = Array.prototype.filter.call(
+          el.parentNode.children, function(c){ return c === el || c.classList.contains('reveal'); });
+        var idx = Math.max(0, siblings.indexOf(el));
+        var delay = Math.min(idx * 90, 450);
+        el.setAttribute('data-delay', delay);
+        el.style.transitionDelay = delay + 'ms';
+        el.classList.add('reveal');
+        io.observe(el);
+      });
+    }
+
+    /* Animated stat counters */
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      var suffix = el.getAttribute('data-suffix') || '';
+      var duration = 1700, startTime = null;
+      function frame(now){
+        if (!startTime) startTime = now;
+        var t = Math.min((now - startTime) / duration, 1);
+        var eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('en-US') + suffix;
+        if (t < 1) requestAnimationFrame(frame);
+      }
+      el.textContent = '0' + suffix;
+      requestAnimationFrame(frame);
+    });
+
+    /* Slight 3D tilt on skill + project cards (mouse / fine pointer only) */
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll('.svc,.proj').forEach(function(card){
+        card.addEventListener('mousemove', function(e){
+          if (card.classList.contains('reveal')) return;
+          var r = card.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = 'perspective(900px) translateY(-6px) rotateX(' +
+            (-y * 5).toFixed(2) + 'deg) rotateY(' + (x * 5).toFixed(2) + 'deg)';
+        });
+        card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+      });
+    }
+  })();
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
